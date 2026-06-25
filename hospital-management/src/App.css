@@ -1,0 +1,20 @@
+body{
+  margin:0;
+  font-family:'Segoe UI',sans-serif;
+  background:#F4F9FF;
+}
+
+.card{
+  border:none;
+  border-radius:20px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+.form-control,
+.form-select{
+  border-radius:12px;
+}
+
+.btn{
+  border-radius:30px;
+}
